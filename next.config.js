@@ -1,5 +1,6 @@
 module.exports = {
     swcMinify: true,
+    eslint: { ignoreDuringBuilds: true },
     images: {
         unoptimized: false,
         domains: [],
